@@ -1,0 +1,8 @@
+# Platform-specific binary — built by install.sh
+scripts/check_if_email_exists
+
+# macOS
+.DS_Store
+
+# API keys (never commit)
+scripts/.env
